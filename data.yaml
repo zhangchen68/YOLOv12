@@ -1,0 +1,9 @@
+train: D:\schoolwork\bishe555\bishe555\Wheat pest and disease dataset\Wheat pest and disease dataset-yolo\train\images # train images (relative to 'path') 4 images
+val: D:\schoolwork\bishe555\bishe555\Wheat pest and disease dataset\Wheat pest and disease dataset-yolo\valid\images # val images (relative to 'path') 4 images
+#test: C:\bishe555\X_小麦病虫害数据集\A_小麦病虫害数据集_YOLO格式\test\images
+
+nc: 12
+
+# class names
+#names: ['CrownAndRootRot','HealthyWheat','LeafRust','PowderyMildew','WheatAphids','WheatCystNematode','WheatLooseSmut','WheatRedSpider','WheatScab','WheatSharpEyespot','WheatStalkRot','WheatTake-all',]
+names: ['冠根腐病','健康小麦','叶锈病','白粉病','小麦蚜虫','小麦囊虫线虫','小麦散黑穗病','小麦红蜘蛛','小麦黑粉病','小麦尖孢眼斑病','小麦茎腐病','小麦全蚀病']
